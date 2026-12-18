@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "dogs-trust",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Puppy 101",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/basics/puppy-training"
+    },
+    "state": "live",
+    "version": 1
+  },
+  {
+    "slug": "avsab-social",
+    "doc": {
+      "kind": "source",
+      "title": "AVSAB · Puppy Socialization",
+      "url": "https://www.avsab.org/wp-content/uploads/2019/01/Puppy-Socialization-Position-Statement-FINAL.pdf"
+    },
+    "state": "live",
+    "version": 1
+  },
+  {
+    "slug": "rolig-start",
+    "doc": {
+      "title": "En rolig start",
+      "kind": "program",
+      "lessons": ["settle", "name", "handling"],
+      "sources": ["dogs-trust"]
+    },
+    "state": "live",
+    "version": 1
+  },
+  {
+    "slug": "udenfor",
+    "doc": {
+      "title": "Kontakt på turen",
+      "kind": "program",
+      "lessons": ["name", "leash", "recall"],
+      "sources": ["dogs-trust"]
+    },
+    "state": "live",
+    "version": 1
+  },
+  {
+    "slug": "hverdagen",
+    "doc": {
+      "title": "Hverdag med hvalp",
+      "kind": "program",
+      "lessons": ["toilet", "meal", "alone"],
+      "sources": ["dogs-trust"]
+    },
+    "state": "live",
+    "version": 1
+  }
+]

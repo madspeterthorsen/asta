@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <title>Din mailadresse · Asta</title>
+    <script>
+      // Supabase returns a fragment. Discard it without storing a browser session.
+      const result = (() => {
+        const fragment = new URLSearchParams(location.hash.slice(1));
+        const query = new URLSearchParams(location.search);
+        history.replaceState(null, "", location.pathname);
+        if (
+          fragment.has("error") ||
+          query.has("error") ||
+          fragment.has("error_code") ||
+          query.has("error_code")
+        )
+          return "error";
+        if (fragment.has("access_token") && fragment.get("type") === "signup")
+          return "signup";
+        return "unknown";
+      })();
+    </script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f8f8f4;
+        color: #223c30;
+        font:
+          1.1rem/1.6 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 34rem;
+        margin: 0 auto;
+        padding: 11vh 1.7rem 3rem;
+      }
+      header {
+        font:
+          italic bold 2.5rem Georgia,
+          serif;
+        margin-bottom: 12vh;
+        letter-spacing: -0.06em;
+      }
+      h1 {
+        font:
+          normal clamp(2.35rem, 7vw, 3.6rem)/1.07 Georgia,
+          serif;
+        letter-spacing: -0.035em;
+        margin: 0;
+      }
+      p {
+        max-width: 27rem;
+        margin: 1.25rem 0 2rem;
+      }
+      a {
+        display: inline-block;
+        border-radius: 2rem;
+        background: #2b5241;
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 0.8rem 1.65rem;
+      }
+      a:focus-visible {
+        outline: 3px solid #223c30;
+        outline-offset: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>Asta</header>
+      <h1>Tilbage til Asta</h1>
+      <p>
+        Åbn linket i din bekræftelsesmail. Har du allerede bekræftet din
+        mailadresse, kan du logge ind i Asta.
+      </p>
+      <a href="/">Åbn Asta i browseren</a>
+    </main>
+    <script>
+      const title = document.querySelector("h1");
+      const message = document.querySelector("p");
+      if (result === "signup") {
+        title.textContent = "Din mail er bekræftet";
+        message.textContent =
+          "Du kan nu vende tilbage til Asta og logge ind med din mailadresse og adgangskode.";
+      } else if (result === "error") {
+        title.textContent = "Linket virkede ikke";
+        message.textContent =
+          "Linket kan være udløbet eller allerede brugt. Prøv at logge ind i Asta, eller åbn det nyeste link i din indbakke.";
+      }
+    </script>
+  </body>
+</html>

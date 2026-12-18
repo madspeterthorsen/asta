@@ -1,0 +1,40 @@
+import { test, expect } from "@playwright/test";
+import { initialState } from "../../src/state/storage";
+import { items } from "../../src/content";
+
+test("warm daily reading preserves paused exercise and has a reading completion", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  const state = initialState();
+  state.onboarding.completed = true;
+  state.dog.name = "Luna";
+  state.dog.alreadyHome = true;
+  state.progress.current = { id: "name", step: 2 };
+  await page.addInitScript(s => {
+    if (!localStorage.getItem("asta.local.v1")) localStorage.setItem("asta.local.v1", JSON.stringify(s));
+  }, state);
+  await page.goto("/");
+  await page.getByRole("button", { name: `Læs ${items.routine.title}`, exact: true }).click();
+  await expect(page).toHaveURL(/content\/routine.*design=warm/);
+  await expect(page.getByRole("heading", { name: items.routine.title, exact: true })).toBeVisible();
+  await expect(page.getByRole("radio")).toHaveCount(0);
+  const read = page.getByRole("button", { name: "Markér som læst", exact: true });
+  await read.scrollIntoViewIfNeeded();
+  await expect(page.getByText(items.routine.body.at(-1)!, { exact: true })).toBeInViewport();
+  await read.click();
+  await expect(page.getByRole("heading", { name: "Læst og gemt", exact: true })).toBeInViewport();
+  await expect(page.getByRole("button", { name: "Næste lektion", exact: true })).toContainText(`Øvelse · ${items["adult-mat"].title}`);
+  await expect(page.getByRole("radio")).toHaveCount(0);
+  let saved = await page.evaluate(() => JSON.parse(localStorage.getItem("asta.local.v1")!));
+  expect(saved.progress.current).toEqual({ id: "name", step: 2 });
+  expect(saved.progress.completed).toContain("routine");
+  await page.getByRole("button", { name: "Tilbage til artiklen", exact: true }).click();
+  await expect(page.getByRole("heading", { name: items.routine.title, exact: true })).toBeInViewport();
+  await page.reload();
+  await expect(page.getByText("1 min · Artikel · Læst", { exact: true })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Markér som læst igen", exact: true })).toHaveCount(1);
+  await page.getByRole("button", { name: "Markér som læst igen", exact: true }).click();
+  await expect(page.getByText("Allerede talt med i dag. Kursusprocenten er uændret.", { exact: true })).toBeVisible();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("asta.local.v1")!).activity.filter((event: any) => event.contentId === "routine").length)).toBe(1);
+  saved = await page.evaluate(() => JSON.parse(localStorage.getItem("asta.local.v1")!));
+  expect(saved.progress.current).toEqual({ id: "name", step: 2 });
+});

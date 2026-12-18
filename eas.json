@@ -1,0 +1,27 @@
+{
+  "cli": {
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "testflight": {
+      "distribution": "store",
+      "environment": "preview",
+      "autoIncrement": true,
+      "env": {
+        "ASTA_TESTFLIGHT": "1",
+        "EXPO_PUBLIC_ASTA_TESTFLIGHT": "1",
+        "EXPO_PUBLIC_ASTA_BETA": "1",
+        "EXPO_NO_DOTENV": "1",
+        "EXPO_PUBLIC_ASTA_CHAT_CLOUD": "1"
+      }
+    }
+  },
+  "submit": {
+    "testflight": {
+      "ios": {
+        "ascAppId": "6848713584",
+        "appleTeamId": "BVC39Q5T7P"
+      }
+    }
+  }
+}

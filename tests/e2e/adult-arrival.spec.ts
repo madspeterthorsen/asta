@@ -1,0 +1,21 @@
+import { test, expect } from '@playwright/test';
+import { initialState } from '../../src/state/storage';
+test('a coming adult dog gets preparation without a puppy plan', async ({page})=>{
+ const s=initialState(); s.onboarding.step=15; s.dog.name='Milo'; s.dog.alreadyHome=false;
+ s.dog.estimatedMonths=48; s.progress.completed=['prepare'];
+ await page.addInitScript(s=>{if(!localStorage.getItem('asta.local.v1'))localStorage.setItem('asta.local.v1',JSON.stringify(s));},s);
+ await page.goto('/onboarding');
+ await expect(page.getByRole('heading',{name:'En god start i et nyt hjem',exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Se medlemskab',exact:true}).click();
+ await page.getByRole('button',{name:'Prøv demoen',exact:true}).click();
+ await page.getByRole('button',{name:'Åbn næste lektion',exact:true}).click();
+ await expect(page).toHaveURL(/content\/door/);
+ const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('asta.local.v1')!));
+ expect(saved.progress.selectedCourse).toBe('new-home');
+ expect(saved.progress.completed).toEqual(['prepare']);
+ await page.goto('/journey');
+ await expect(page.getByRole('button',{name:'Skift forløb: En god start i et nyt hjem',exact:true})).toBeVisible();
+ await page.screenshot({path:'reviews/adult-arrival-390.png'});
+ await page.getByRole('button',{name:'Hverdagen med en voksen hund',exact:true}).click();
+ await expect(page.getByRole('button',{name:'Skift forløb: Hverdagen med en voksen hund',exact:true})).toBeVisible();
+});

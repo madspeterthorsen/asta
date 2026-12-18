@@ -1,0 +1,15 @@
+/*
+!/package.json
+!/package-lock.json
+!/app.json
+!/app.config.js
+!/eas.json
+!/tsconfig.json
+!/metro.config.js
+!/assets/
+!/src/
+!/public/
+**/.env*
+**/*.p8
+**/*.p12
+**/.DS_Store

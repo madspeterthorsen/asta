@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="340" viewBox="0 0 360 340" role="img" aria-labelledby="title">
+  <title id="title">Asta siddende med adskilte animationslag</title>
+  <!-- Rotate the head at (202,154), ears at their upper attachments, and tail at (112,253). -->
+  <g id="tail">
+    <path fill="#a45b43" d="M119 266C97 278 71 261 65 244C59 236 63 222 71 226C70 210 85 209 90 221C94 211 106 218 103 230C104 244 110 248 123 246Z"/>
+    <path fill="none" stroke="#493528" stroke-width="2" stroke-linecap="round" d="M73 231Q75 241 84 245"/>
+  </g>
+  <g id="body">
+    <path fill="#be7756" d="M203 147C194 158 172 176 158 195C141 213 125 221 105 239C91 251 91 270 100 280C107 289 128 291 155 291L234 290C244 288 250 282 247 274C242 260 237 239 235 216C233 194 236 171 225 152Z"/>
+    <path fill="#a86149" d="M114 261C125 246 153 245 165 260C174 269 166 279 177 289L146 291C122 293 108 286 110 276Z"/>
+    <path fill="none" stroke="#493528" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M104 241C94 254 93 271 103 280M115 258C133 246 157 250 166 263C171 271 170 280 172 286M204 218C208 244 211 269 219 282M154 281Q159 283 160 289M227 280Q230 282 231 288M236 279Q240 282 240 287"/>
+  </g>
+  <g id="head">
+    <g id="ear-far">
+      <path fill="#844735" d="M223 79C237 66 254 79 263 89C274 101 282 113 278 127C281 139 271 148 263 143C258 153 247 149 241 140C228 123 225 99 223 79Z"/>
+      <path fill="none" stroke="#493528" stroke-width="2" stroke-linecap="round" d="M257 85Q271 95 276 111"/>
+    </g>
+    <g id="face">
+      <path fill="#be7756" d="M167 81C171 69 185 64 196 67C197 55 208 52 214 59C223 54 234 59 233 66C247 66 251 75 254 88C257 104 264 118 261 131C260 144 250 153 238 160C221 170 196 170 180 159C170 151 158 143 154 131C149 111 154 92 167 81Z"/>
+      <path fill="#d6956d" d="M210 127C219 118 232 114 244 117C254 119 263 124 261 134C259 146 248 153 237 158C223 164 205 156 205 146C205 138 206 133 210 127Z"/>
+      <path fill="none" stroke="#493528" stroke-width="2" stroke-linecap="round" d="M174 76Q185 65 196 69M198 67Q202 53 211 57M216 64Q225 57 231 62M234 153Q242 153 245 148"/>
+      <path fill="#493528" d="M234 130C240 125 250 124 252 128C254 131 248 139 245 140C241 140 232 135 234 130Z"/>
+    </g>
+    <g id="ear-near">
+      <path fill="#955139" d="M171 84C159 78 150 87 143 99C137 109 131 124 133 139C128 148 133 160 141 158C143 168 157 174 163 165C170 173 182 165 182 153C187 141 183 124 180 113C177 103 177 93 171 84Z"/>
+      <path fill="none" stroke="#493528" stroke-width="2" stroke-linecap="round" d="M151 94Q144 103 142 114M140 151Q141 156 146 158"/>
+    </g>
+    <g id="eyes-open" fill="#493528">
+      <ellipse cx="201" cy="115" rx="3.1" ry="4.2" transform="rotate(-13 201 115)"/>
+      <ellipse cx="242" cy="104" rx="2.7" ry="3.5" transform="rotate(-13 242 104)"/>
+    </g>
+    <g id="eyes-closed" opacity="0" fill="none" stroke="#493528" stroke-width="2" stroke-linecap="round">
+      <path d="M197 115Q201 118 205 114M239 104Q242 107 245 103"/>
+    </g>
+  </g>
+</svg>

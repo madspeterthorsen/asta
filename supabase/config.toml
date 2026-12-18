@@ -1,0 +1,5 @@
+project_id = "asta-projekt"
+
+# Only the login-free beta uses the public project key and shared server quota.
+[functions.asta-beta-chat]
+verify_jwt = false

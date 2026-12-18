@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 136" role="img" aria-labelledby="title">
+  <title id="title">Asta, en siddende maltipoo</title>
+  <g id="hale" fill="#984e3e">
+    <path d="M62 118c-24 7-39-2-41-16-1-6 4-9 9-5-1-9 9-10 12-3 3-6 10-3 9 4-1 5 3 9 12 9Z"/>
+  </g>
+  <g id="krop" fill="#c47a60">
+    <path d="M83 61c-8 8-8 18-21 27-14 10-18 27-8 34 7 5 15 3 23 3h32c6 0 10-4 8-9l-5-8c-5-12 0-32-10-44Z"/>
+    <path d="M64 111q13-8 23 2m12-17 3 23" fill="none" stroke="#362b28" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g id="hoved">
+    <path id="oere-bagved" fill="#984e3e" d="M109 30c11-5 24 10 25 24 1 11-7 16-14 8-8 0-11-17-11-32Z"/>
+    <path id="ansigt" fill="#c47a60" d="M62 56c-4-8 0-20 8-25-1-5 4-8 9-7 1-6 10-8 14-4 4-4 11 0 11 5 13 2 22 13 24 24 2 7-1 12-7 16-4 10-14 15-24 15-16 0-29-6-35-24Z"/>
+    <path id="oere-foran" fill="#984e3e" d="M73 33c-9-3-17 6-20 16-3 11-5 17 1 24 3 5 11 6 14 3 9-1 13-14 10-26-1-7-2-13-5-17Z"/>
+    <path id="snude" fill="#362b28" d="M109 55c2-3 11-5 12-2s-3 7-5 8c-3 0-8-3-7-6Z"/>
+    <g id="oejne" fill="#362b28">
+      <ellipse cx="89" cy="50" rx="1.8" ry="2.7" transform="rotate(-15 89 50)"/>
+      <ellipse cx="112" cy="42" rx="1.5" ry="2.2" transform="rotate(-15 112 42)"/>
+    </g>
+    <path id="blink" visibility="hidden" fill="none" stroke="#362b28" stroke-width="1.7" stroke-linecap="round" d="m87 50 4-1m19-6 3-1"/>
+  </g>
+</svg>

@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "ref-bid",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Hvalpebid og leg",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/unwanted-behaviours/mouthing-nipping-and-biting"
+    }
+  },
+  {
+    "slug": "ref-moede",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Møder med andre hunde",
+      "url": "https://www.dogstrust.org.uk/dog-advice/puppy/introduce-puppy-to-other-dogs"
+    }
+  },
+  {
+    "slug": "ref-miljoe",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Introduktion til omverdenen",
+      "url": "https://www.dogstrust.org.uk/dog-advice/puppy/puppy-socialisation-introduction"
+    }
+  },
+  {
+    "slug": "ref-ren",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Renlighed",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/basics/house-or-toilet-training"
+    }
+  },
+  {
+    "slug": "ref-ro",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Ro på tæppet",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/basics/settle-training"
+    }
+  },
+  {
+    "slug": "ref-op",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Høj aktivitet og uro",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/unwanted-behaviours/hyperactive-and-restlessness"
+    }
+  },
+  {
+    "slug": "ref-alene",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Gradvis alenetid",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/home/time-alone"
+    }
+  },
+  {
+    "slug": "ref-uro",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Utryghed ved adskillelse",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/unwanted-behaviours/separation-anxiety"
+    }
+  },
+  {
+    "slug": "ref-vaner",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Gode vaner i hvalpetiden",
+      "url": "https://www.dogstrust.org.uk/dog-advice/puppy/good-habits"
+    }
+  },
+  {
+    "slug": "ref-loen",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Belønningsbaseret træning",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/techniques/positive-reinforcement-training-with-rewards"
+    }
+  },
+  {
+    "slug": "ref-mark",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Markørsignal",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/techniques/introducing-a-marker"
+    }
+  },
+  {
+    "slug": "ref-stress",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Stress og frygt",
+      "url": "https://www.dogstrust.org.uk/dog-advice/understanding-your-dog/signs-your-dog-may-be-stressed"
+    }
+  },
+  {
+    "slug": "ref-sprog",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Hundens kropssprog",
+      "url": "https://www.dogstrust.org.uk/dog-advice/understanding-your-dog/body-language"
+    }
+  },
+  {
+    "slug": "ref-forsvar",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Ressourceforsvar",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/unwanted-behaviours/resource-guarding-food-and-toys"
+    }
+  },
+  {
+    "slug": "ref-kald",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Indkald",
+      "url": "https://www.dogstrust.org.uk/dog-advice/training/basics/recall-training"
+    }
+  },
+  {
+    "slug": "ref-ung",
+    "doc": {
+      "kind": "source",
+      "title": "Blue Cross · Unghunden",
+      "url": "https://www.bluecross.org.uk/advice/dog/behaviour-and-training/adolescence-in-dogs"
+    }
+  },
+  {
+    "slug": "ref-snor",
+    "doc": {
+      "kind": "source",
+      "title": "Blue Cross · Gå i løs line",
+      "url": "https://www.bluecross.org.uk/advice/dog/behaviour-and-training/how-to-stop-your-dog-pulling-on-the-lead"
+    }
+  },
+  {
+    "slug": "ref-nat",
+    "doc": {
+      "kind": "source",
+      "title": "Blue Cross · Hvalpens nattesøvn",
+      "url": "https://www.bluecross.org.uk/advice/dog/behaviour-and-training/how-to-get-your-puppy-to-sleep-through-the-night"
+    }
+  },
+  {
+    "slug": "ref-pleje",
+    "doc": {
+      "kind": "source",
+      "title": "Dogs Trust · Tryg håndtering",
+      "url": "https://www.dogstrust.org.uk/dog-advice/health-wellbeing/at-home/how-to-handle-your-dog"
+    }
+  },
+  {
+    "slug": "ref-human",
+    "doc": {
+      "kind": "source",
+      "title": "AVSAB · Humane træningsmetoder",
+      "url": "https://www.avsab.org/wp-content/uploads/2021/08/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+    }
+  },
+  {
+    "slug": "ref-social",
+    "doc": {
+      "kind": "source",
+      "title": "AVSAB · Tidlig socialisering",
+      "url": "https://www.avsab.org/wp-content/uploads/2024/12/Puppy-Socialization-Position-Statement-FINAL.pdf"
+    }
+  }
+]

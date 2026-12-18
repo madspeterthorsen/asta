@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "ASTA",
+    "slug": "asta",
+    "icon": "./assets/brand/asta-ios.png",
+    "version": "1.0.0",
+    "scheme": "asta",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dk.asta.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Vælg et billede af din hund til profilen."
+      }
+    },
+    "android": {
+      "package": "dk.asta.app",
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA"
+      ]
+    },
+    "web": {
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-widgets",
+        {
+          "widgets": [
+            {
+              "name": "AstaToday",
+              "displayName": "Dagens træning",
+              "description": "Se næste øvelse og dagens plan.",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "systemMedium"]
+              }
+            },
+            {
+              "name": "AstaWeek",
+              "displayName": "Ugen med din hund",
+              "description": "Følg de sidste syv dages træning.",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "systemMedium"]
+              }
+            }
+          ]
+        }
+      ],
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

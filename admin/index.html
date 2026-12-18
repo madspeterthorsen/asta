@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="da">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Asta · Redaktion</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f6f5ee;
+      color: #153429;
+      font: 16px/1.5 system-ui;
+    }
+    header {
+      padding: 18px 5%;
+      background: #10291e;
+      color: #efffd0;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    strong {
+      font: bold 34px Georgia;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(270px, 32%) 1fr;
+      max-width: 1300px;
+      margin: auto;
+    }
+    aside,
+    article {
+      padding: 28px;
+    }
+    aside {
+      background: #e8ede2;
+    }
+    h1 {
+      font: 38px Georgia;
+      margin: 0 0 15px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 26px 0 8px;
+    }
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+      padding: 11px 14px;
+      border: 1px solid #b0bcaf;
+      border-radius: 10px;
+      width: 100%;
+      color: inherit;
+      background: white;
+      margin: 4px 0;
+    }
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+    button {
+      cursor: pointer;
+      background: #183c2b;
+      color: white;
+      border: 0;
+      width: auto;
+      font-weight: 600;
+    }
+    button:hover,
+    button:focus-visible {
+      box-shadow: 0 0 0 3px #79ac65;
+    }
+    button:disabled {
+      opacity: 0.5;
+    }
+    #list button {
+      width: 100%;
+      text-align: left;
+      color: #183c2b;
+      background: transparent;
+      border-bottom: 1px solid #cad4c8;
+      border-radius: 0;
+    }
+    #list button[aria-current="true"] {
+      background: white;
+      border-radius: 12px;
+    }
+    small {
+      display: block;
+      color: #4b6252;
+      font-weight: 400;
+    }
+    label {
+      display: block;
+      margin: 12px 0;
+      font-weight: 600;
+    }
+    #msg {
+      position: sticky;
+      top: 0;
+      background: #e4f8bc;
+      padding: 12px 5%;
+      z-index: 1;
+    }
+    #msg:empty {
+      display: none;
+    }
+    .light {
+      background: #dce7d4;
+      color: #193e2c;
+    }
+    .warn {
+      background: #823b31;
+    }
+    section {
+      border: 1px solid #cfdbcc;
+      padding: 12px 18px;
+      border-radius: 16px;
+      background: #ffffff88;
+      margin: 10px 0;
+    }
+    #actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    input[type="checkbox"] {
+      width: auto;
+    }
+    a {
+      color: inherit;
+    }
+    @media (max-width: 730px) {
+      main {
+        display: block;
+      }
+      aside {
+        max-height: 350px;
+        overflow: auto;
+      }
+      article {
+        padding: 20px;
+      }
+    }
+  </style>
+  <header><strong>Asta</strong> Redaktionen · Vidensbase</header>
+  <div role="status" id="msg">Henter indhold …</div>
+  <main>
+    <aside>
+      <button id="new">＋ Nyt indhold</button
+      ><input
+        id="q"
+        type="search"
+        aria-label="Søg"
+        placeholder="Søg efter titel eller ID"
+      /><select id="filter" aria-label="Filtrér efter type">
+        <option value="">Alle typer</option>
+      </select>
+      <div id="list"></div>
+    </aside>
+    <article id="editor"></article>
+  </main>
+  <script src="/panel.js"></script>
+</html>
